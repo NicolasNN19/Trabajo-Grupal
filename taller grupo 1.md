@@ -1,3 +1,5 @@
+
+```bash
 algoritmo CourseNave
 
     definir nombre, clasificacion como caracter
@@ -76,3 +78,4 @@ algoritmo CourseNave
     escribir "promedio VO2 leger grupo: ", PromedioVO2_leger / 2, " ml/kg/min"
 
 finalgoritmo
+```
